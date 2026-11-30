@@ -1,6 +1,6 @@
 
 body {
-    background-color: #f7f4ed;
+    background-color: #cacaca;
     color: #192c40;
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
@@ -8,7 +8,7 @@ body {
 }
 
 .header {
-    background-color: #192c40;
+    background-color: #000000;
     color: white;
     text-align: center;
     padding: 25px;
